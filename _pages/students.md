@@ -11,6 +11,16 @@ nav_order: 6
 
 ## Current PhD Students: (the year of joining our group, 部分学生是合作指导，to be updated)
 
+Mr. Gan Runzhuo (graduated from 电子科技大学, 2027): 
+
+Mr. Shao Bingqin (graduated from 华中科技大学, 2027): 
+
+Mr. Zhang Yingying (graduated from 天津大学, 2027): 
+
+Mr. Liu Chang (graduated from 北京科技大学, 2027): 
+
+Mr. Li Xiaofeng (graduated from 东南大学, 2027): 
+
 Mr. Xu Zichao (graduated from 大连理工大学, 2026): Multi-modal LLM Inference
 
 Mr. Ding Ruiyi (graduated from 上海大学, 2026, co-advised): Multi-modal LLM Post-training Infrastructure
@@ -19,6 +29,8 @@ Mr. Huo Yukang (graduated from 中国农业大学, 2026, co-advised): Undecided
 
 Mr. Chen Qi (graduated from 复旦大学, 2026): Agentic and Reinforcement Learning Systems
 
+Mr. Liu Bingzheng (graduated from 复旦大学, 2026, co-advised): Multi-modal LLM Infra
+
 Mr. Liu Yuxuan (graduated from 复旦大学, 2026): Scale-up Networks for LLM Training and Inference
 
 Mr. Liang Zuning (graduated from 复旦大学, 2025): Agentic AI Systems
@@ -26,8 +38,6 @@ Mr. Liang Zuning (graduated from 复旦大学, 2025): Agentic AI Systems
 Mr. Liu Boliang (graduated from 复旦大学, 2025): Scale-out Networks for LLM Training and Inference
 
 Mr. Tian Hang (graduated from 上海交通大学, 2025): Scale-up Networks for LLM Training and Inference
-
-Ms. Wen Ming (graduated from 复旦大学, 硕转博, 2025): LLM Alignment and Agentic AI Security
 
 Mr. Zhou Zhou (graduated from 电子科技大学, 2024): LLM Inference Acceleration
 
@@ -73,6 +83,8 @@ Ms. He Zhaoying (graduated from 中山大学, 2024): Online Learning for Inferen
 
 Most graduates joined Tencent, Alibaba, or Huawei, while the rest began their careers in state-owned enterprises or government agencies.
 <br>
+
+Ms. Wen Ming (graduated from 复旦大学, 2026): Federated Learning and LLM Security, joined Shanghai Innovation Institute
 
 Mr. Wang Junkai (graduated from 复旦大学, 2026): Offer: PhD scholarship @ University of Washington
 
