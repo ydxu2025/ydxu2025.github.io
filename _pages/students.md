@@ -9,17 +9,17 @@ nav_order: 6
 
 在技术日新月异的今天，大家互通有无、一起探索，希望能够产生有趣的新知识。
 
-## Current PhD Students: (the year of joining our group, 部分学生是合作指导，to be updated)
+## Current PhD Students: (the year of joining our group, 部分学生是合作指导)
 
-Mr. Gan Runzhuo (graduated from 电子科技大学, 2027): 
+Mr. Gan Runzhuo (graduated from 电子科技大学, 2027): Scale-up Networks
 
-Mr. Shao Bingqin (graduated from 华中科技大学, 2027): 
+Mr. Shao Bingqin (graduated from 华中科技大学, 2027): Reinforcement Learning for LLM Post-training
 
-Mr. Zhang Yingying (graduated from 天津大学, 2027): 
+Mr. Zhang Yingying (graduated from 天津大学, 2027): Agentic AI
 
-Mr. Liu Chang (graduated from 北京科技大学, 2027): 
+Mr. Liu Chang (graduated from 北京科技大学, 2027): DPU
 
-Mr. Li Xiaofeng (graduated from 东南大学, 2027): 
+Mr. Li Xiaofeng (graduated from 东南大学, 2027): GPU-CPU collaboration
 
 Mr. Xu Zichao (graduated from 大连理工大学, 2026): Multi-modal LLM Inference
 
@@ -47,11 +47,11 @@ Mr. Yao Zhiyi (graduated from 复旦大学, 2023): Scale-up Networks for LLM Tra
 
 ## Current Master Students: (the year of joining our group)
 
-Mr. Fu Jiaquan (from 南开大学, 2027)
+Mr. Fu Jiaquan (from 南开大学, 2027): AIOps
 
-Ms. Xu Minxuan (from 复旦大学, 2027)
+Ms. Xu Minxuan (from 复旦大学, 2027): Reinforcement Learning for LLM Post-training
 
-Ms. Wu Yuxi (from 复旦大学, 2027)
+Ms. Wu Yuxi (from 复旦大学, 2027): Agentic AI memory
 
 Mr. Peng Dingkang (graduated from 上海交通大学, 2026): Multi-modal LLM Inference
 
