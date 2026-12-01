@@ -21,13 +21,13 @@ Mr. Liu Chang (graduated from 北京科技大学, 2027): DPU
 
 Mr. Li Xiaofeng (graduated from 东南大学, 2027): GPU-CPU collaboration
 
-Mr. Xu Zichao (graduated from 大连理工大学, 2026): Multi-modal LLM Inference
+Mr. Xu Zichao (graduated from 大连理工大学, 2026, with SLAI): Multi-modal LLM Inference
 
-Mr. Ding Ruiyi (graduated from 上海大学, 2026, co-advised): Multi-modal LLM Post-training Infrastructure
+Mr. Ding Ruiyi (graduated from 上海大学, 2026, with SII, co-advised): Multi-modal LLM Post-training Infrastructure
 
-Mr. Huo Yukang (graduated from 中国农业大学, 2026, co-advised): Undecided
+Mr. Huo Yukang (graduated from 中国农业大学, with BZI, 2026, co-advised): Undecided
 
-Mr. Chen Qi (graduated from 复旦大学, 2026): Agentic and Reinforcement Learning Systems
+Mr. Chen Qi (graduated from 复旦大学, with SII, 2026): Agentic and Reinforcement Learning Systems
 
 Mr. Liu Bingzheng (graduated from 复旦大学, 2026, co-advised): Multi-modal LLM Infra
 
