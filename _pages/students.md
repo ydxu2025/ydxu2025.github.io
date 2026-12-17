@@ -17,7 +17,7 @@ Mr. Shao Bingqin (graduated from 华中科技大学, 2027): Reinforcement Learni
 
 Mr. Zhang Yingying (graduated from 天津大学, 2027): Agentic AI
 
-Mr. Liu Chang (graduated from 北京科技大学, 2027): DPU
+Mr. Liu Chang (graduated from 北京科技大学, 2027, with SII): DPU
 
 Mr. Li Xiaofeng (graduated from 东南大学, 2027): GPU-CPU collaboration
 
